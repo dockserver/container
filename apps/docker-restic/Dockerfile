@@ -43,13 +43,13 @@ RUN \
     apk del --quiet --clean-protected --no-progress && \
     rm -rf /var/cache/apk/* /tmp/*
 
-FROM ghcr.io/linuxserver/baseimage-alpine:3.24-12e32735-ls19
+FROM ghcr.io/linuxserver/baseimage-alpine:3.24-ce12a13f-ls20
 
 ARG TARGETPLATFORM
 ARG BUILDPLATFORM
 
 ARG BASE_VERSION=3.24.4
-ARG ALPINE_VERSION=3.24-12e32735-ls19
+ARG ALPINE_VERSION=3.24-ce12a13f-ls20
 ARG RCLONE_VERSION=v1.76.0
 
 RUN \
