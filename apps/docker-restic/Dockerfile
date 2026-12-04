@@ -16,7 +16,7 @@
 #####################################
 # shellcheck disable=SC2086
 # shellcheck disable=SC2046
-FROM alpine:3.24.4 as builder
+FROM alpine:3.25.0 as builder
 
 LABEL org.opencontainers.image.source="https://github.com/dockserver/container"
 
@@ -48,7 +48,7 @@ FROM ghcr.io/linuxserver/baseimage-alpine:3.24-ce12a13f-ls20
 ARG TARGETPLATFORM
 ARG BUILDPLATFORM
 
-ARG BASE_VERSION=3.24.4
+ARG BASE_VERSION=3.25.0
 ARG ALPINE_VERSION=3.24-ce12a13f-ls20
 ARG RCLONE_VERSION=v1.76.0
 
