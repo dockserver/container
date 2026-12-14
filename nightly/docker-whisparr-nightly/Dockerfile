@@ -16,7 +16,7 @@
 #####################################
 # shellcheck disable=SC2086
 # shellcheck disable=SC2046
-FROM ghcr.io/linuxserver/baseimage-alpine:3.25-63750026-ls3
+FROM ghcr.io/linuxserver/baseimage-alpine:3.25-63750026-ls4
 LABEL org.opencontainers.image.source="https://github.com/dockserver/container"
 
 ARG TARGETPLATFORM
@@ -24,7 +24,7 @@ ARG BUILDPLATFORM
 
 ARG VERSION=
 ARG BRANCH=nightly
-ARG ALPINE_VERSION=3.25-63750026-ls3
+ARG ALPINE_VERSION=3.25-63750026-ls4
 
 RUN \
   echo "**** install build packages ****" && \
