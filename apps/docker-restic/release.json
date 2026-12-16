@@ -2,7 +2,7 @@
    "appname": "docker-restic",
    "apppic": "./images/docker-restic.png",
    "appfolder": "./apps/docker-restic",
-   "newversion": "3.25.0",
+   "newversion": "3.25.1",
    "rclone": "v1.76.1",
    "baseimage": "alpine",
    "buildimage": "alpine",
