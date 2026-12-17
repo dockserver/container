@@ -186,7 +186,7 @@ apps docker-wiki
    "appbranch": "master",
    "newversion": "3.25.1",
    "appversion": "1.4.74",
-   "wikiversion": "9.8.2",
+   "wikiversion": "9.8.3",
    "baseimage": "alpine",
    "description": "Docker + Traefik with Authelia and Cloudflare Protection",
    "body": "Upgrading docker-wiki to 3.25.1",
