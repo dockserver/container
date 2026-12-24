@@ -21,7 +21,7 @@ LABEL org.opencontainers.image.source="https://github.com/dockserver/container"
 
 ARG TARGETPLATFORM
 ARG BUILDPLATFORM
-ARG VERSION="596.0.1-alpine"
+ARG VERSION="596.0.2-alpine"
 
 RUN \
   echo "**** update packages ****" && \
