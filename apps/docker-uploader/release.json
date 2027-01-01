@@ -4,7 +4,7 @@
    "appfolder": "./apps/docker-uploader",
    "newversion": "3.25.1",
    "baseimage": "ghcr.io/linuxserver/baseimage-alpine",
-   "baseversion": "3.25-8bf5a988-ls6",
+   "baseversion": "3.25-1f4016bf-ls7",
    "body": "Upgrading docker-uploader to ",
    "user": "dockserver image update[bot]"
 }
